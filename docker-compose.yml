@@ -1,0 +1,17 @@
+services:
+  runit:
+    build:
+      context: .
+      dockerfile: docker/runit/Dockerfile
+    image: use-runit:runit
+    ports:
+      - "8081:8080"
+
+  supervisord:
+    build:
+      context: .
+      dockerfile: docker/supervisord/Dockerfile
+    image: use-runit:supervisord
+    ports:
+      - "8082:8080"
+

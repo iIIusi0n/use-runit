@@ -1,0 +1,2 @@
+#!/bin/sh
+exec python3 /app/process.py --name worker --kind loop --interval 2

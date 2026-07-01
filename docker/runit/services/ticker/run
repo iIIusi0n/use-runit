@@ -1,0 +1,2 @@
+#!/bin/sh
+exec python3 /app/process.py --name ticker --kind loop --interval 5
